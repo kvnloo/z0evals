@@ -28,6 +28,7 @@
     "status": {
       "enum": [
         "draft",
+        "preregistered",
         "frozen",
         "published",
         "superseded"
